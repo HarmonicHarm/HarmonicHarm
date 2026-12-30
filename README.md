@@ -1,4 +1,3 @@
-## Hello
 
 I have a background in mathematics and statistics and enjoy
 building things involving data, AI and software.
