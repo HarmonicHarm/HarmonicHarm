@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hello
 
-<!--
-**HarmonicHarm/HarmonicHarm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I have a background in mathematics and statistics and enjoy
+building things involving data, AI and software.
 
-Here are some ideas to get you started:
+Lately, I've been exploring cloud infrastructure, machine
+learning and full-stack development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+- [BusinessIQ](https://github.com/HarmonicHarm/BusinessIQ) —
+  Business analytics platform with forecasting, AI-generated
+  insights and automated reporting. [Live demo](https://businessanalytics.amplify.app)
+
+- [Insurance Claims Analysis](https://github.com/HarmonicHarm/insurance-claims-analysis) —
+  Exploring predictive modelling and class imbalance across
+  50,000 automobile insurance policies.
+
+- [Local RAG Assistant](https://github.com/HarmonicHarm/local-rag-assistant) —
+  Ask questions about PDF documents using locally hosted AI.
+
+- [Local AI Search Agent](https://github.com/HarmonicHarm/local-ai-search-agent) —
+  An AI agent that searches the web and synthesizes information.
+
+### Technologies
+
+**Languages:** Python, SQL, JavaScript
+
+**Data:** pandas, NumPy, scikit-learn, PostgreSQL
+
+**AI:** LangChain, LangGraph, Ollama, ChromaDB
+
+**Web:** React, Next.js, FastAPI
+
+**Infrastructure:** AWS, Docker, Kubernetes, GitHub Actions
